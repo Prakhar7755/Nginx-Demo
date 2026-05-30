@@ -1,0 +1,60 @@
+# Version control
+.git
+.gitignore
+
+# Dependency directories
+node_modules
+vendor
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.venv
+venv
+
+# Logs
+*.log
+logs
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+dist
+build
+target
+out
+
+# IDE/editor files
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker files (optional)
+Dockerfile
+.dockerignore
+
+# Test files
+coverage
+.coverage
+pytest_cache
+*.test.js
+*.spec.js
+
+# Temporary files
+tmp
+temp
+*.tmp
+
+# Documentation (optional)
+README.md
+docs
